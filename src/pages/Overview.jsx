@@ -32,7 +32,7 @@ export default function Overview() {
           <span className="tag cyan" style={{ fontSize: 11 }}>LIVE</span>
         </div>
         <div className="page-subtitle">
-          Real-time telemetry · FlyGroundX Platform · Powered by Piefly Aerospace
+          Real-time telemetry · FlyGroundX Platform · Powered by SFT
         </div>
       </div>
 

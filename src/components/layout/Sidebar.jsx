@@ -66,7 +66,7 @@ export default function Sidebar({ activePage, setActivePage, telemetry }) {
           NET: {signal} dBm
         </div>
         <div>IP67 · 12-DOF</div>
-        <div style={{ color: 'var(--text-muted)', fontSize: 9, marginTop: 4 }}>by Piefly Aerospace</div>
+        <div style={{ color: 'var(--text-muted)', fontSize: 9, marginTop: 4 }}>by SFT</div>
       </div>
 
       <div className="sidebar-divider" />

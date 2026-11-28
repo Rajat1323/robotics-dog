@@ -656,7 +656,7 @@ function CamVideo({
         <div className="camera-overlay-br">
           <div style={{ color: 'var(--accent-cyan)', fontWeight: 700 }}>FlyGroundX</div>
           <div>{view.desc}</div>
-          <div style={{ color: 'var(--text-muted)', fontSize: 9 }}>Piefly Aerospace · Deep Robotics X30 Pro</div>
+          <div style={{ color: 'var(--text-muted)', fontSize: 9 }}>SFT · Deep Robotics X30 Pro</div>
         </div>
       )}
 
@@ -821,7 +821,7 @@ export default function CameraFeed() {
 
     ctx.fillStyle = '#88a0c0';
     ctx.font = '11px "Share Tech Mono", monospace';
-    ctx.fillText('Piefly Aerospace · Deep Robotics X30 Pro', 935, 684);
+    ctx.fillText('SFT · Deep Robotics X30 Pro', 935, 684);
 
     // Generate guaranteed high-quality JPEG Data URL
     const jpgDataUrl = canvas.toDataURL('image/jpeg', 0.95);
@@ -852,7 +852,7 @@ export default function CameraFeed() {
           <span className="tag green" style={{ fontSize: 11 }}>● LIVE 1080P</span>
         </div>
         <div className="page-subtitle">
-          Deep Robotics X30 Pro · Multi-Spectrum Vision Array · Piefly Aerospace FlyGroundX
+          Deep Robotics X30 Pro · Multi-Spectrum Vision Array · SFT FlyGroundX
         </div>
       </div>
 

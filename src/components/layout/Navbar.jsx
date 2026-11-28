@@ -9,8 +9,8 @@ export default function Navbar({ telemetry }) {
       <div className="navbar-brand">
         <div className="navbar-logo-container">
           <img
-            src="/piefly-logo.png"
-            alt="PieFly Logo"
+            src="/sf-logo.png"
+            alt="Logo"
             className="navbar-brand-logo"
           />
         </div>
@@ -19,7 +19,7 @@ export default function Navbar({ telemetry }) {
             <span>FlyGround</span>X
           </div>
           <div style={{ fontSize: 10, color: 'var(--text-muted)', fontFamily: 'Share Tech Mono, monospace', letterSpacing: 2 }}>
-            BY PIEFLY AEROSPACE · X30 PRO PLATFORM v1.0
+            BY SFT · X30 PRO PLATFORM v1.0
           </div>
         </div>
       </div>
