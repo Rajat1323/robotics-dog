@@ -1,4 +1,5 @@
 import { Power, Bell, Shield, Clock } from 'lucide-react';
+import sfLogo from '../../assets/sf-logo.png';
 
 export default function Navbar({ telemetry }) {
   const { connected, uptime, uptimeFormatted, battery } = telemetry;
@@ -9,7 +10,7 @@ export default function Navbar({ telemetry }) {
       <div className="navbar-brand">
         <div className="navbar-logo-container">
           <img
-            src="/sf-logo.png"
+            src={sfLogo}
             alt="Logo"
             className="navbar-brand-logo"
           />
